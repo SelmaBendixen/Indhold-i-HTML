@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../mobilsite"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "indhold"
+  }
+}
